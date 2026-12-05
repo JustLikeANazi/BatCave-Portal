@@ -1,0 +1,13 @@
+services:
+  workspace:
+    build:
+      context: .
+      dockerfile: Containerfile
+    container_name: my-workspace-docker
+    env_file:
+      - .env
+    ports:
+      - "0.0.0.0:8080:8080"
+    volumes:
+      - /opt/my-workspace-docker/data:/app/data
+    restart: unless-stopped
