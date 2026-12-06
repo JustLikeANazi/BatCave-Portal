@@ -1,25 +1,30 @@
-# 🦇 BatCave Workspace
+# 🏢 Wayne Enterprise Portal
 
-> **"The night is dark, but your data is safe."**
-> A personal productivity command center built for those who work in the shadows.
+> **"It's not who I am underneath, but what I do that defines me."**
+> A secure, internal productivity portal built to manage your empire.
 
-![Version](https://img.shields.io/badge/version-9.6-f5c518)
+![Version](https://img.shields.io/badge/version-12.0-00a8ff)
 ![Docker](https://img.shields.io/badge/Docker-Ready-blue)
 ![React](https://img.shields.io/badge/React-18-61dafb)
 ![Node](https://img.shields.io/badge/Node.js-22-green)
 
-## 🚀 Features
+## 🚀 Core Modules
 
-- **📊 Dashboard**: Overview of tasks, work, money, and system health.
+- **📊 Dashboard**: Central command center with system health, quick actions, and daily wisdom.
+- **🎯 Habits Tracker**: Build discipline and track your daily streaks.
+- **🎮 Entertainment Hub**: Track Movies, TV Series, Anime, and Games with a 5-star rating system.
+- **💰 Finance & Budgets**: Income/expense tracking, monthly analytics, and strict budget limits.
+- **🎓 Learning Portal**: Track courses, labs, books, YouTube/KodeKloud resources, and flashcards.
 - **📅 Calendar**: Unified view of all tasks, transactions, and journal entries.
-- **📝 Notes & Journal**: Markdown supported writing with daily mood tracking.
-- **✅ Tasks & Work Tasks**: Personal recurring tasks and Jira-style Kanban work tracking.
-- **💰 Money**: Income/expense tracking with monthly analytics and charts.
-- **🎓 Learning Portal**: Track courses (Labs & Books) with progress bars.
-- **📁 Materials**: Google Drive-style file management with categories and drag-drop.
-- **💾 Backups**: Full data management with safety-restore features.
-- **📱 PWA Ready**: Installable on mobile and desktop.
-- **🌙 Bat-Theme**: Dark mode UI optimized for the Batcave.
+- **📝 Notes & Journal**: Markdown-supported writing with daily mood tracking.
+- **✅ Tasks & Projects**: Personal recurring tasks and Jira-style Kanban board.
+- **📁 Assets**: Google Drive-style file management with categories and drag-drop.
+- **💾 Daily Backups**: Full snapshot backups with safety-restore features.
+
+## 🎮 Gamification (The Wayne Way)
+
+- **XP & Leveling**: Earn XP for completing tasks, writing journals, and maintaining habits. Level up from *Intern* to *CEO (Bruce Wayne)*.
+- **Focus Timer**: Built-in Pomodoro timer with Bat-signal glow to keep you locked in.
 
 ## 🛠 Tech Stack
 
@@ -34,7 +39,7 @@
    git clone https://github.com/JustLikeANazi/BatCave-Portal.git
    cd BatCave-Portal
 
-2. **Create the `.env` file** (Required, as it contains secrets):
+2. **Create the .env file** (Required, as it contains secrets):
    cat > .env <<ENV
    PORT=8080
    AUTH_USER=admin
@@ -50,9 +55,9 @@
 
 ## 📂 Data Persistence
 
-All user data is safely stored outside the container in `/opt/my-workspace-docker/data`.
+All user data is safely stored outside the container in /opt/my-workspace-docker/data.
 If you migrate servers, simply copy this folder to the new server.
 
 ## 🦇 License
 
-Private & Confidential. The Batman will find you if you leak the secrets.
+Private & Confidential. Wayne Enterprise is watching.
