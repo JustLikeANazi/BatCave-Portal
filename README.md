@@ -40,12 +40,13 @@
    cd BatCave-Portal
 
 2. **Create the .env file** (Required, as it contains secrets):
-   cat > .env <<ENV
-   PORT=8080
-   AUTH_USER=admin
-   AUTH_PASSWORD=YourStrongPassword
-   AUTH_SECRET=$(openssl rand -hex 32)
-   ENV
+cat > .env <<EOF
+PORT=8080
+AUTH_USER=admin
+AUTH_PASSWORD='Kaung2001@'
+AUTH_SECRET=$(openssl rand -hex 32)
+EOF
+
 
 3. **Run with Docker:**
    docker compose up -d --build
