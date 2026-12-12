@@ -43,7 +43,7 @@
 cat > .env <<EOF
 PORT=8080
 AUTH_USER=admin
-AUTH_PASSWORD='Kaung2001@'
+AUTH_PASSWORD='YourPassword'
 AUTH_SECRET=$(openssl rand -hex 32)
 EOF
 
